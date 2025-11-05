@@ -1,0 +1,244 @@
+{
+  "hash": "cfd313c9",
+  "configHash": "527ecef0",
+  "lockfileHash": "5ac05f82",
+  "browserHash": "f97ec346",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "f360120b",
+      "needsInterop": true
+    },
+    "@radix-ui/react-dialog": {
+      "src": "../../@radix-ui/react-dialog/dist/index.mjs",
+      "file": "@radix-ui_react-dialog.js",
+      "fileHash": "a96db1d3",
+      "needsInterop": false
+    },
+    "@radix-ui/react-label": {
+      "src": "../../@radix-ui/react-label/dist/index.mjs",
+      "file": "@radix-ui_react-label.js",
+      "fileHash": "ab905e20",
+      "needsInterop": false
+    },
+    "@radix-ui/react-popover": {
+      "src": "../../@radix-ui/react-popover/dist/index.mjs",
+      "file": "@radix-ui_react-popover.js",
+      "fileHash": "63c96ec4",
+      "needsInterop": false
+    },
+    "@radix-ui/react-radio-group": {
+      "src": "../../@radix-ui/react-radio-group/dist/index.mjs",
+      "file": "@radix-ui_react-radio-group.js",
+      "fileHash": "6aca41b6",
+      "needsInterop": false
+    },
+    "@radix-ui/react-select": {
+      "src": "../../@radix-ui/react-select/dist/index.mjs",
+      "file": "@radix-ui_react-select.js",
+      "fileHash": "56775a70",
+      "needsInterop": false
+    },
+    "@radix-ui/react-slot": {
+      "src": "../../@radix-ui/react-slot/dist/index.mjs",
+      "file": "@radix-ui_react-slot.js",
+      "fileHash": "75a691e8",
+      "needsInterop": false
+    },
+    "@radix-ui/react-tabs": {
+      "src": "../../@radix-ui/react-tabs/dist/index.mjs",
+      "file": "@radix-ui_react-tabs.js",
+      "fileHash": "877b7fbc",
+      "needsInterop": false
+    },
+    "@radix-ui/react-toast": {
+      "src": "../../@radix-ui/react-toast/dist/index.mjs",
+      "file": "@radix-ui_react-toast.js",
+      "fileHash": "dc162c29",
+      "needsInterop": false
+    },
+    "@radix-ui/react-tooltip": {
+      "src": "../../@radix-ui/react-tooltip/dist/index.mjs",
+      "file": "@radix-ui_react-tooltip.js",
+      "fileHash": "3a755ed9",
+      "needsInterop": false
+    },
+    "@supabase/supabase-js": {
+      "src": "../../@supabase/supabase-js/dist/module/index.js",
+      "file": "@supabase_supabase-js.js",
+      "fileHash": "4236b378",
+      "needsInterop": false
+    },
+    "@tanstack/react-query": {
+      "src": "../../@tanstack/react-query/build/modern/index.js",
+      "file": "@tanstack_react-query.js",
+      "fileHash": "e7d74075",
+      "needsInterop": false
+    },
+    "bcryptjs": {
+      "src": "../../bcryptjs/index.js",
+      "file": "bcryptjs.js",
+      "fileHash": "0aff447b",
+      "needsInterop": false
+    },
+    "class-variance-authority": {
+      "src": "../../class-variance-authority/dist/index.mjs",
+      "file": "class-variance-authority.js",
+      "fileHash": "d0b4fe69",
+      "needsInterop": false
+    },
+    "clsx": {
+      "src": "../../clsx/dist/clsx.mjs",
+      "file": "clsx.js",
+      "fileHash": "c51bec84",
+      "needsInterop": false
+    },
+    "cmdk": {
+      "src": "../../cmdk/dist/index.mjs",
+      "file": "cmdk.js",
+      "fileHash": "879a1ece",
+      "needsInterop": false
+    },
+    "date-fns": {
+      "src": "../../date-fns/index.mjs",
+      "file": "date-fns.js",
+      "fileHash": "14511f71",
+      "needsInterop": false
+    },
+    "html5-qrcode": {
+      "src": "../../html5-qrcode/esm/index.js",
+      "file": "html5-qrcode.js",
+      "fileHash": "fb0d8170",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "50cc3e99",
+      "needsInterop": false
+    },
+    "next-themes": {
+      "src": "../../next-themes/dist/index.mjs",
+      "file": "next-themes.js",
+      "fileHash": "c0f0977e",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "70812d43",
+      "needsInterop": true
+    },
+    "react-day-picker": {
+      "src": "../../react-day-picker/dist/index.esm.js",
+      "file": "react-day-picker.js",
+      "fileHash": "3016a93a",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "90c4ad75",
+      "needsInterop": true
+    },
+    "react-qr-code": {
+      "src": "../../react-qr-code/lib/index.js",
+      "file": "react-qr-code.js",
+      "fileHash": "2403e6b8",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "1208839b",
+      "needsInterop": false
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "c564b987",
+      "needsInterop": true
+    },
+    "sonner": {
+      "src": "../../sonner/dist/index.mjs",
+      "file": "sonner.js",
+      "fileHash": "8cbfbb95",
+      "needsInterop": false
+    },
+    "tailwind-merge": {
+      "src": "../../tailwind-merge/dist/bundle-mjs.mjs",
+      "file": "tailwind-merge.js",
+      "fileHash": "ca479608",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-U7P2NEEE": {
+      "file": "chunk-U7P2NEEE.js"
+    },
+    "chunk-M2L767F2": {
+      "file": "chunk-M2L767F2.js"
+    },
+    "chunk-COCYWFQH": {
+      "file": "chunk-COCYWFQH.js"
+    },
+    "chunk-HOSROLRO": {
+      "file": "chunk-HOSROLRO.js"
+    },
+    "chunk-VNZW4LX2": {
+      "file": "chunk-VNZW4LX2.js"
+    },
+    "chunk-7XWEU57R": {
+      "file": "chunk-7XWEU57R.js"
+    },
+    "chunk-ZC3BDKWM": {
+      "file": "chunk-ZC3BDKWM.js"
+    },
+    "chunk-WXTWEME6": {
+      "file": "chunk-WXTWEME6.js"
+    },
+    "chunk-C6MTR254": {
+      "file": "chunk-C6MTR254.js"
+    },
+    "chunk-V5HFRF4I": {
+      "file": "chunk-V5HFRF4I.js"
+    },
+    "chunk-7BZBBSCC": {
+      "file": "chunk-7BZBBSCC.js"
+    },
+    "chunk-REWER3PG": {
+      "file": "chunk-REWER3PG.js"
+    },
+    "chunk-Y3TVPKH4": {
+      "file": "chunk-Y3TVPKH4.js"
+    },
+    "chunk-ZB566VGM": {
+      "file": "chunk-ZB566VGM.js"
+    },
+    "chunk-WKPU6CFI": {
+      "file": "chunk-WKPU6CFI.js"
+    },
+    "chunk-ZTPM5JCL": {
+      "file": "chunk-ZTPM5JCL.js"
+    },
+    "chunk-D5XE7FAR": {
+      "file": "chunk-D5XE7FAR.js"
+    },
+    "chunk-W6L2VRDA": {
+      "file": "chunk-W6L2VRDA.js"
+    },
+    "chunk-HKFJJYQE": {
+      "file": "chunk-HKFJJYQE.js"
+    },
+    "chunk-CRNJR6QK": {
+      "file": "chunk-CRNJR6QK.js"
+    },
+    "chunk-ZMLY2J2T": {
+      "file": "chunk-ZMLY2J2T.js"
+    },
+    "chunk-4B2QHNJT": {
+      "file": "chunk-4B2QHNJT.js"
+    }
+  }
+}
